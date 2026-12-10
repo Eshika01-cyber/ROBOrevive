@@ -42,7 +42,7 @@ Assembling a robotic arm from loose 3D-printed parts usually means switching bet
 |---|---|---|
 | ![](docs/images/recognition.gif) | ![](docs/images/assembly.gif) | ![](docs/images/voice.gif) |
 
-<!-- TODO: export short clips from your demo videos as GIFs -->
+Demo video link:-https://horizon.meta.com/shares/HVGcAQVK2kRUFLNsraeFQctKFv2QXy/?hwsh=FLYo0MZcQC&utm_source=whatsapp&utm_medium=SHARE&utm_parent=SHARING&utm_cohort=ORGANIC_UNKNOWNf
 
 ## 🦾 The Robotic Arm
 
