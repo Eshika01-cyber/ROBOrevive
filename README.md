@@ -184,11 +184,11 @@ The full project report — 3D-printed parts, assembly sequence, process flow, C
 
 ## 🔮 Future Work
 
-<!-- TODO: e.g. assembly error detection, support for more robots, live servo control from the headset -->
+To build this AR assembly for industrial robotic arm along with dynamic user interaction panel including live control of robotic arm by hands or fingers of the user.
 
 ## 👤 Author
 
-**Your Name** — [LinkedIn](https://linkedin.com/in/TODO) · [Email](mailto:TODO)
+**Eshika Gupta** — [LinkedIn](https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BjBLVcBS1QJC98n0y%2FzyXMg%3D%3D#:~:text=www.linkedin.com,Vanity%20URL%20name) · [Email](mailto:eshikaguptamg111@gmail.com)
 
 ## 📜 License
 
