@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="PowerR4Master" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="PowerR4Masters_assembly" assemblyId="b0874d6375c944cfbf91ad0640139c3d">
+<Part name="PowerR4Master" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0206718 0.19348 0.993726" rotation="AD: 0.999723 0.0443097 -0.628451 186.827" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

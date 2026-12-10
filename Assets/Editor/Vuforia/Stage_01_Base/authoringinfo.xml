@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="Stage_01_Base" targetId="f726b4841c69436fa079cdf753d67506" version="14.0" toolVersion="11.4.4" bbox="-0.0806048 -0.0021426 -0.0400672 0.059513 0.0508125 0.0780443" upVector="0 1 0" previewImage="f726b4841c69436fa079cdf753d67506_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="Stage_01_Bases_assembly" assemblyId="9f6fbe8306c04c328be12416ec3776c3">
+<Part name="Stage_01_Base" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="-0.0037055 -0.00364085 0.306743" rotation="AD: 0.998917 0.122741 -0.428688 209.304" image="Stage_01_Base_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

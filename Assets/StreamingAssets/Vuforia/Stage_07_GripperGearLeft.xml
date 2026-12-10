@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="Stage_07_GripperGearLeft" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="Stage_07_GripperGearLefts_assembly" assemblyId="ba218a4c86c841468658501f7d8e9c8d">
+<Part name="Stage_07_GripperGearLeft" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="-0.0253437 0.134142 0.858782" rotation="AD: 0.999423 0.100824 -0.372375 208.352" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="0.00922765 0.144352 0.856832" rotation="AD: -0.981103 -0.284792 0.981883 157.289" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="-0.0329881 0.173511 0.856564" rotation="AD: 0.999997 -0.0185775 0.128817 196.277" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

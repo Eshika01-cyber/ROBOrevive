@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="Stage_06_GripperBase" targetId="74ed5c3419ec4c3abb520431682d9f81" version="14.0" toolVersion="11.4.4" bbox="-0.0806048 -0.00214261 -0.0400672 0.059513 0.374067 0.0871435" upVector="0 1 0" previewImage="74ed5c3419ec4c3abb520431682d9f81_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="Stage_06_GripperBases_assembly" assemblyId="df3901879dba468f81657f59a13eeb71">
+<Part name="Stage_06_GripperBase" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0145638 0.127458 0.844694" rotation="AD: 0.998914 0.121297 -0.434514 208.548" image="Stage_06_GripperBase_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="0.0306552 0.144176 0.844734" rotation="AD: -0.882999 -0.545173 1.81305 165.513" image="Stage_06_GripperBase_GuideView_0001.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

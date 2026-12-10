@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="arm_link_11" targetId="2cb0ccedc588442d8820df5451578d49" version="14.0" toolVersion="11.4.4" bbox="-0.0296742 -0.0065 -0.00349184 0.0216756 0.024 0.151742" upVector="0 1 0" previewImage="2cb0ccedc588442d8820df5451578d49_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="arm_link_11s_assembly" assemblyId="7042edd0b46a4477bd6d98539686aed2">
+<Part name="arm_link_11" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0578858 0.0334393 0.193959" rotation="AD: -0.757792 -0.87391 1.4023 150.874" image="arm_link_11_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="-0.0594668 0.0332914 0.203502" rotation="AD: 0.74016 -1.01341 1.23625 218.01" image="arm_link_11_GuideView_0001.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="-0.0742292 0.00253521 0.22317" rotation="AD: 0.923222 -0.715106 0.883397 234.078" image="arm_link_11_GuideView_0002.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

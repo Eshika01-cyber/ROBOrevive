@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="PowerR4Master" targetId="b67d822004474097b7c7c6c8bcb4c806" version="14.0" toolVersion="11.4.4" bbox="-0.0806048 -0.00214261 -0.0400672 0.059513 0.434687 0.0871435" upVector="0 1 0" previewImage="b67d822004474097b7c7c6c8bcb4c806_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="PowerR4Masters_assembly" assemblyId="b0874d6375c944cfbf91ad0640139c3d">
+<Part name="PowerR4Master" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0206718 0.19348 0.993726" rotation="AD: 0.999723 0.0443097 -0.628451 186.827" image="PowerR4Master_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

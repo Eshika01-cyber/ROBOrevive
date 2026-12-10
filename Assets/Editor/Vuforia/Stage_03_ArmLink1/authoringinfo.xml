@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="Stage_03_ArmLink1" targetId="946eb2c0c51b42fcbf2df810d083b0d3" version="14.0" toolVersion="11.4.4" bbox="-0.0806048 -0.00214261 -0.0400672 0.059513 0.222921 0.0871435" upVector="0 1 0" previewImage="946eb2c0c51b42fcbf2df810d083b0d3_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="Stage_03_ArmLink1s_assembly" assemblyId="840078af869f47e8a8642e7d9937929d">
+<Part name="Stage_03_ArmLink1" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0236546 0.110516 0.559835" rotation="AD: -0.999871 -0.0172137 2.57966 179.724" image="Stage_03_ArmLink1_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

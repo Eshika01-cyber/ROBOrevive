@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="arm_link_11" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="arm_link_11s_assembly" assemblyId="7042edd0b46a4477bd6d98539686aed2">
+<Part name="arm_link_11" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0578858 0.0334393 0.193959" rotation="AD: -0.757792 -0.87391 1.4023 150.874" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="-0.0594668 0.0332914 0.203502" rotation="AD: 0.74016 -1.01341 1.23625 218.01" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="-0.0742292 0.00253521 0.22317" rotation="AD: 0.923222 -0.715106 0.883397 234.078" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

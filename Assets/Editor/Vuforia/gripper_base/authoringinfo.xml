@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="gripper_base" targetId="d526b434753d4fb892f6a2cbb8403dd8" version="14.0" toolVersion="11.4.4" bbox="-0.0247583 -0.0231295 -0.016 0.0234127 0.0389508 0.003" upVector="0 0 1" previewImage="d526b434753d4fb892f6a2cbb8403dd8_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="gripper_bases_assembly" assemblyId="804cebdc3a8949128ac6767a538226f9">
+<Part name="gripper_base" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0072619 0.00627614 0.144701" rotation="AD: -0.584147 0.985777 3.25458 121.594" image="gripper_base_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="-0.00739271 0.00593816 0.144994" rotation="AD: -0.696394 -0.932959 -3.19423 109.915" image="gripper_base_GuideView_0001.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="-0.00739271 0.00593816 0.17453" rotation="AD: -0.696394 -0.932959 -3.19423 109.915" image="gripper_base_GuideView_0002.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0003" translation="0.00793838 0.0032905 0.176217" rotation="AD: -0.783756 0.865969 3.30365 99.0515" image="gripper_base_GuideView_0003.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0004" translation="0.00739516 0.00650218 0.132022" rotation="AD: -0.617839 0.992519 2.57715 120.903" image="gripper_base_GuideView_0004.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

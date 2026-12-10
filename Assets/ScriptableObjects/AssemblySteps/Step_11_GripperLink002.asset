@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37391deff51bf3a41870bdd7893278c5, type: 3}
+  m_Name: Step_11_GripperLink002
+  m_EditorClassIdentifier: Assembly-CSharp::RoboticArmAR.Data.AssemblyStepData
+  stepIndex: 10
+  stepTitle: Gripper Link 3
+  instructionText: install the third linkage and verify smooth movement
+  targetJoint: 6
+  partPrefab: {fileID: 3635527693315587980, guid: d2d14f965ab172a42a75ef709b6f1c01, type: 3}
+  ghostPrefab: {fileID: 7524591000113099933, guid: 2986f741ebe8f2e46bd8afc8a7b97472, type: 3}
+  explodedLocalPosition: {x: 0, y: 0, z: 0}
+  explodedLocalEulerAngles: {x: 0, y: 0, z: 0}
+  assembledLocalPosition: {x: 0, y: 0, z: 0}
+  assembledLocalEulerAngles: {x: 0, y: 0, z: 0}
+  requiredTools: []
+  requiredFasteners: []
+  narrationClip: {fileID: 0}
+  referenceDiagram: {fileID: 0}
+  autoAdvanceHoldTime: 0

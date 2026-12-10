@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37391deff51bf3a41870bdd7893278c5, type: 3}
+  m_Name: Step_06_GripperBase
+  m_EditorClassIdentifier: Assembly-CSharp::RoboticArmAR.Data.AssemblyStepData
+  stepIndex: 5
+  stepTitle: Gripper Base
+  instructionText: Mount the gripper base onto the wrist link and ensure proper alignment
+  targetJoint: 4
+  partPrefab: {fileID: 7093678143466303583, guid: 5da4421e1f447c84d93a1d2080fcfeaa, type: 3}
+  ghostPrefab: {fileID: 2695986665587441310, guid: d3cba1002e3562249a2b51aaba00ba5b, type: 3}
+  explodedLocalPosition: {x: 0, y: 0, z: 0}
+  explodedLocalEulerAngles: {x: 0, y: 0, z: 0}
+  assembledLocalPosition: {x: 0, y: 0, z: 0}
+  assembledLocalEulerAngles: {x: 0, y: 0, z: 0}
+  requiredTools: []
+  requiredFasteners: []
+  narrationClip: {fileID: 0}
+  referenceDiagram: {fileID: 0}
+  autoAdvanceHoldTime: 0

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="Stage_03_ArmLink1" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="Stage_03_ArmLink1s_assembly" assemblyId="840078af869f47e8a8642e7d9937929d">
+<Part name="Stage_03_ArmLink1" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0236546 0.110516 0.559835" rotation="AD: -0.999871 -0.0172137 2.57966 179.724" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

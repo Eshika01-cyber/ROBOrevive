@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="Stage_13_GripperPartleft" targetId="a2331a97d71b4ebfb2e78d2ca7a06b14" version="14.0" toolVersion="11.4.4" bbox="-0.0806048 -0.00214261 -0.0400672 0.059513 0.433589 0.0871435" upVector="0 1 0" previewImage="a2331a97d71b4ebfb2e78d2ca7a06b14_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="Stage_13_GripperPartlefts_assembly" assemblyId="1dd0ef55d29c4bc6a6e9279f63c3602e">
+<Part name="Stage_13_GripperPartleft" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0230047 0.168762 0.967622" rotation="AD: 0.998206 0.128248 -0.545628 203.165" image="Stage_13_GripperPartleft_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="-0.0213273 0.188798 0.936335" rotation="AD: 0.871539 -0.585461 1.67554 197.511" image="Stage_13_GripperPartleft_GuideView_0001.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="0.00453576 0.190327 0.899994" rotation="AD: 0.517219 -0.934121 2.48174 188.243" image="Stage_13_GripperPartleft_GuideView_0002.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0003" translation="-0.0142719 0.21132 0.842032" rotation="AD: 0.99998 -0.0256034 -0.257921 169.022" image="Stage_13_GripperPartleft_GuideView_0003.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

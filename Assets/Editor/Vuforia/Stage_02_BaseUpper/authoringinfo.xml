@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="Stage_02_BaseUpper" targetId="3799f7ef147e44019dbba8f6b9ac0fb3" version="14.0" toolVersion="11.4.4" bbox="-0.0806048 -0.00214261 -0.0400672 0.059513 0.109827 0.0780443" upVector="0 1 0" previewImage="3799f7ef147e44019dbba8f6b9ac0fb3_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="Stage_02_BaseUppers_assembly" assemblyId="f1ca38f8cabf4912a1b8a7c0416bf703">
+<Part name="Stage_02_BaseUpper" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="-0.0112662 0.0157499 0.374278" rotation="AD: 0.99876 0.106652 -0.539134 198.488" image="Stage_02_BaseUpper_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e406f4b2f5d19fd4fa6ab2cdd1475eca, type: 3}
+  m_Name: TutorialDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::RoboticArmAR.Data.TutorialDatabase
+  steps:
+  - {fileID: 11400000, guid: 23d5064d90096734590a3cea9a26b69d, type: 2}
+  - {fileID: 11400000, guid: 54b5aa1478061d943b45002c793dc7cb, type: 2}
+  - {fileID: 11400000, guid: 1a52c9c17e6da7b4f96711d1b3c23333, type: 2}
+  - {fileID: 11400000, guid: 51a69448c6ab87a4a8999c940f7e7046, type: 2}
+  - {fileID: 11400000, guid: 6c2f13476f1ac4146a13d43b9e8c0b84, type: 2}
+  - {fileID: 11400000, guid: 6472d73b1e7cd0c40b2933b70af8486d, type: 2}
+  - {fileID: 11400000, guid: 2b1a8c546a37d2c4488d3d841dd2acec, type: 2}
+  - {fileID: 11400000, guid: 9a4e574a4ae95ee4da8c2a4b4e6fa719, type: 2}
+  - {fileID: 11400000, guid: 00582c4c0dda5ce418d911e5cd1c7f02, type: 2}
+  - {fileID: 11400000, guid: 6aa4138a53c570d428fa0d5c2d70e881, type: 2}
+  - {fileID: 11400000, guid: 9e752a9886f96e14397a5ada04a73f88, type: 2}
+  - {fileID: 11400000, guid: b4dedc5667d5b9b4998d8845fce99b99, type: 2}
+  - {fileID: 11400000, guid: 19f28ceeb2addf44e8a85f7ded765e09, type: 2}
+  - {fileID: 11400000, guid: 26778a9e17559584285255b8720b6e3b, type: 2}

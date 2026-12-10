@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37391deff51bf3a41870bdd7893278c5, type: 3}
+  m_Name: Step_07_GripperGearLeft
+  m_EditorClassIdentifier: Assembly-CSharp::RoboticArmAR.Data.AssemblyStepData
+  stepIndex: 6
+  stepTitle: Left Gripper gear
+  instructionText: Insert the left gripper gear into the gripper base and check that
+    it rotates freely
+  targetJoint: 6
+  partPrefab: {fileID: 7387366035432409922, guid: 03c66862d730b4c42a22a75409b53aff, type: 3}
+  ghostPrefab: {fileID: 6897774890477491976, guid: f064b7f0276ca104c8e55015b7be711f, type: 3}
+  explodedLocalPosition: {x: 0, y: 0, z: 0}
+  explodedLocalEulerAngles: {x: 0, y: 0, z: 0}
+  assembledLocalPosition: {x: 0, y: 0, z: 0}
+  assembledLocalEulerAngles: {x: 0, y: 0, z: 0}
+  requiredTools: []
+  requiredFasteners: []
+  narrationClip: {fileID: 0}
+  referenceDiagram: {fileID: 0}
+  autoAdvanceHoldTime: 0

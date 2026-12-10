@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="gripper_part_right" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="gripper_part_rights_assembly" assemblyId="f4aa1056298043ebbf27fa6062307d66">
+<Part name="gripper_part_right" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.0277601 0.0149743 0.0951735" rotation="AD: 0.395014 4.02563 -0.948356 177.434" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="0.0156246 0.0228239 0.0735409" rotation="AD: -0.583564 3.474 -0.847599 184.501" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="0.0220902 0.0163558 0.0681551" rotation="AD: -0.128246 2.32226 -1.09883 182.703" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0003" translation="0.0321212 0.00250261 0.0839729" rotation="AD: 0.798706 2.67138 -0.646152 172.277" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0004" translation="0.0242123 0.0163857 0.0783602" rotation="AD: -0.138541 2.19211 -1.11289 183.272" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="Stage_02_BaseUpper" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="Stage_02_BaseUppers_assembly" assemblyId="f1ca38f8cabf4912a1b8a7c0416bf703">
+<Part name="Stage_02_BaseUpper" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="-0.0112662 0.0157499 0.374278" rotation="AD: 0.99876 0.106652 -0.539134 198.488" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

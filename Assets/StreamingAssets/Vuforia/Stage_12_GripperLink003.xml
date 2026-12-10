@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+<Tracking>
+<ModelTarget name="Stage_12_GripperLink003" motionHint="adaptive" trackingMode="car" optimizeTrackingFor="default"/>
+
+</Tracking>
+
+<Assembly name="Stage_12_GripperLink003s_assembly" assemblyId="b50c0c0146aa4d8f96ef25460acb8d62">
+<Part name="Stage_12_GripperLink003" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.00257373 0.164749 0.919306" rotation="AD: 0.999838 0.0575278 -0.334536 198.497" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="0.0303268 0.173014 0.895928" rotation="AD: -0.926184 -0.421266 2.07712 170.714" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="0.00702422 0.190786 0.884837" rotation="AD: 0.309748 -0.978686 4.21951 181.896" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0003" translation="-0.0159259 0.18649 0.869976" rotation="AD: 1 -0.00101594 0.0372716 183.121" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARConfig>

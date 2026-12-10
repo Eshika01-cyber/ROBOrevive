@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARInfo>
+<TargetSet version="27.0" toolVersion="11.4.4">
+<ModelTarget name="base_link" targetId="711f30fcb72344119e245d0a63391e4a" version="14.0" toolVersion="11.4.4" bbox="-0.08 -0.0305 -0.0408238 0.059 0.02037 0.0771762" upVector="0 1 0" previewImage="711f30fcb72344119e245d0a63391e4a_preview.jpg"/>
+
+</TargetSet>
+
+<Assembly name="base_links_assembly" assemblyId="c5aadc5458aa41e59a27b8ffe8c3d3cf">
+<Part name="base_link" translation="0 0 0" rotation="AD: 0 0 1 0"/>
+<EntryPoint name="GuideView_0000" translation="0.020607 -0.0193623 0.312653" rotation="AD: 0.947915 0.591028 -0.833978 231.458" image="base_link_GuideView_0000.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0001" translation="-0.00945773 -0.0260716 0.310031" rotation="AD: 0.999286 0.126747 -0.335832 219.109" image="base_link_GuideView_0001.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0002" translation="0.0221209 0.0128528 0.283006" rotation="AD: 0.0514165 -1.26749 1.62396 182.231" image="base_link_GuideView_0002.png" trained="no">
+
+</EntryPoint>
+<EntryPoint name="GuideView_0003" translation="-0.0131681 0.00404351 0.284544" rotation="AD: 0.92395 -0.639284 0.957249 225.374" image="base_link_GuideView_0003.png" trained="no">
+
+</EntryPoint>
+
+</Assembly>
+
+</QCARInfo>
